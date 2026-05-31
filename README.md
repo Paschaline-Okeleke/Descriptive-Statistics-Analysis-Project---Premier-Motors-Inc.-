@@ -37,7 +37,7 @@ Insight:There is no disparity btw the male and female purchasing power.
 •	Scatter Plots & Histograms
 •	Data Cleaning using IF() and ISBLANK()
 
-# Key Insights
+# Conclusion
 •	Income positively influences car purchasing decisions
 •	Wealth distribution highlights inequality among customers 
 •	Gender-based differences exist in income and not on spending patterns
